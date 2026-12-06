@@ -1,0 +1,52 @@
+{
+  "name": "@slfguardian/ai-sdk",
+  "version": "0.1.0",
+  "description": "Pre-action security tools for the Vercel AI SDK",
+  "license": "MIT",
+  "author": "SLF Guardian <team@slfguardian.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/slfguardian/slf-guardian-ai-sdk.git"
+  },
+  "type": "module",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run tests/client.test.ts",
+    "test:watch": "vitest",
+    "test:live": "vitest run tests/live.test.ts",
+    "test:e2e": "tsx tests/e2e.ts"
+  },
+  "peerDependencies": {
+    "ai": "^7.0.0",
+    "zod": "^3.25.76 || ^4.1.8"
+  },
+  "devDependencies": {
+    "@ai-sdk/groq": "4.0.91",
+    "@types/node": "26.6.11",
+    "ai": "7.1.1",
+    "tsup": "9.0.0",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2",
+    "zod": "4.6.7"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
