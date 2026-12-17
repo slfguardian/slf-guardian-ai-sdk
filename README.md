@@ -8,7 +8,7 @@ Pre-action security checks for the Vercel AI SDK. The package exposes six tools:
 npm install @slfguardian/ai-sdk ai zod
 ```
 
-Set `SLF_GUARDIAN_API_KEY` in the agent process. A free key has 50 calls and can be created without signup:
+Set `SLF_GUARDIAN_API_KEY` in the agent process. A free key includes 500 checks per month and can be created without signup:
 
 ```sh
 curl -X POST https://slfguardian.com/v1/keys \
@@ -41,14 +41,14 @@ The model needs `GROQ_API_KEY`; the tools use `SLF_GUARDIAN_API_KEY` unless conf
 
 | Tool | API check | Price per call |
 | --- | --- | ---: |
-| `checkPackage` | npm or PyPI package safety | $0.02 |
+| `checkPackage` | npm or PyPI package safety | $0.005 |
 | `checkDomain` | domain trust and DNS | $0.01 |
 | `checkCommand` | shell or SQL command risk | $0.01 |
 | `checkPrompt` | prompt-injection indicators | $0.01 |
 | `auditCode` | static source audit | $0.05 |
-| `scanSite` | passive website scan | $0.10 |
+| `scanSite` | passive website scan | $0.02 |
 
-Prices are in USDC on Base for successful paid calls. New API keys include 50 free calls; see [pricing](https://slfguardian.com/pricing) for top-up options.
+Prices are x402 pay-per-call prices in USDC on Base for successful paid calls. Free API keys include 500 checks per month; with a key, extra checks cost 0.01 USD each. See [API plans and limits](https://slfguardian.com/api).
 
 ## Individual tools
 
