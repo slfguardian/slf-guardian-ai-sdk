@@ -133,7 +133,7 @@ describe("SlfGuardianClient requests", () => {
     }).checkDomain({ domain: "example.com" });
 
     expect(result).toMatchObject({ ok: false, error, status });
-    expect((result as { help: string }).help).toContain("https://slfguardian.com/pricing");
+    expect((result as { help: string }).help).toContain("https://slfguardian.com/api");
   });
 
   it("returns tools with all six named operations", () => {

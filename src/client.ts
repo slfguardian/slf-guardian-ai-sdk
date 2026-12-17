@@ -17,7 +17,7 @@ type JsonObject = Record<string, unknown>;
 
 const DEFAULT_BASE_URL = "https://slfguardian.com";
 const FREE_KEY_HELP =
-  "The free API key includes 50 calls. If it is exhausted, see https://slfguardian.com/pricing for top-up options, or create a new no-signup key with POST https://slfguardian.com/v1/keys and an empty JSON body.";
+  "The free API key includes 500 checks per month. If it is exhausted, see https://slfguardian.com/api for top-up options, or create a new no-signup key with POST https://slfguardian.com/v1/keys and an empty JSON body.";
 const keyPromises = new Map<string, Promise<string>>();
 
 function environmentApiKey(): string | undefined {
