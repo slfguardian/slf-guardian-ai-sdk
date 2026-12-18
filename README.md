@@ -48,7 +48,7 @@ The model needs `GROQ_API_KEY`; the tools use `SLF_GUARDIAN_API_KEY` unless conf
 | `auditCode` | static source audit | $0.05 |
 | `scanSite` | passive website scan | $0.02 |
 
-Prices are x402 pay-per-call prices in USDC on Base for successful paid calls. Free API keys include 500 checks per month; monthly card plans via Polar are Starter ($9/month, 2,000 checks — [subscribe](https://buy.polar.sh/polar_cl_HrAM4nYxKI1GIO4cCxioS6yPQVaPfHAQ2UNGB4P5xaC)) and Team ($19/month, 10,000 checks — [subscribe](https://buy.polar.sh/polar_cl_nvGicOsZUjkHvuWJ5ZRe5IHUa8XXsosIMmpL713ZAEc)), or extra checks at 0.01 USD each prepaid. One key works across the Security API, MCP server and [Package Guard](https://slfguardian.com/package-guard). See [API plans and limits](https://slfguardian.com/api).
+Prices are x402 pay-per-call prices in USDC on Base for successful paid calls. Free API keys include 500 checks per month; monthly card plans via Polar are Starter ($9/month, 2,000 checks — [subscribe](https://buy.polar.sh/polar_cl_HrAM4nYxKI1GIO4cCxioS6yPQVaPfHAQ2UNGB4P5xaC)) and Team ($19/month, 10,000 checks — [subscribe](https://buy.polar.sh/polar_cl_nvGicOsZUjkHvuWJ5ZRe5IHUa8XXsosIMmpL713ZAEc)), or extra checks at 0.01 USD each prepaid. One key can be used with the Security API, MCP server and [Package Guard](https://slfguardian.com/package-guard). Each product has its own monthly quota of checks. See [API plans and limits](https://slfguardian.com/api).
 
 ## Individual tools
 
