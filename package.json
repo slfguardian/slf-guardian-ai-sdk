@@ -1,6 +1,6 @@
 {
   "name": "@slfguardian/ai-sdk",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Pre-action security tools for the Vercel AI SDK",
   "license": "MIT",
   "author": "SLF Guardian <team@slfguardian.com>",
